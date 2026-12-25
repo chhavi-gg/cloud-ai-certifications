@@ -1,6 +1,6 @@
 # Cloud AI Certifications
 
-![Three ladders of certifications: AWS, Microsoft and Google Cloud](docs/cover.jpg)
+![A beginner, middle and advanced exam for AWS, Microsoft and Google](docs/cover.jpg)
 
 Which AI certification should you take on AWS, Microsoft or Google Cloud, and in what order? This page has only exams listed on the official sites, with the retired ones marked.
 
