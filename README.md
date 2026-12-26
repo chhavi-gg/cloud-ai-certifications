@@ -6,6 +6,22 @@ Which AI certification should you take on AWS, Microsoft or Google Cloud, and in
 
 **Checked on 25 December 2026.** Exams change often, so open the official link before you pay.
 
+| Before you start | |
+| --- | --- |
+| **Who it's for** | Students and working people who ask "which exam should I take?" |
+| **Know first** | Nothing for the beginner exams. The others expect you to have built things |
+| **Why it matters** | An exam costs money and weeks of study, and some popular courses still teach exams that have ended |
+| **At the end** | One exam that suits you, and a six-week plan for it |
+| **Time and cost** | 10 minutes to choose. AWS exams here cost $100 to $300 |
+
+## Do you need one at all?
+
+| It helps when | It helps less when |
+| --- | --- |
+| A job advert or your company asks for it | You have nothing built to show beside it |
+| You're changing fields and need a clear plan to study | You hope it will get you a job by itself |
+| Your company pays for the exam | You can't afford it now. The free lessons teach the same things |
+
 ## Choose in one minute
 
 | You are | Start with |
@@ -63,6 +79,14 @@ Prices depend on your country and are shown on each page.
 | 6 | Second practice test, then the exam. If you score low, move the date. |
 
 Free official lessons: [AWS Skill Builder](https://skillbuilder.aws/), [Microsoft Learn](https://learn.microsoft.com/en-us/training/), [Google Skills](https://www.skills.google/). Some content on them is paid.
+
+## Where this is used at work
+
+Cloud engineers, solutions architects and cloud sales teams are the people most often asked for certificates. In an interview, expect questions about what you built, so keep your week 5 project ready to show.
+
+## Next step
+
+Build that project with [the cloud path](https://github.com/chhavi-gg/cloud-learning-path) or [the AI path](https://github.com/chhavi-gg/agentic-ai-learning-path).
 
 ## Stay honest
 
